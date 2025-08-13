@@ -1,0 +1,8 @@
+pandas
+numpy
+yfinance
+ccxt
+PyYAML
+python-dotenv
+Flask
+requests
